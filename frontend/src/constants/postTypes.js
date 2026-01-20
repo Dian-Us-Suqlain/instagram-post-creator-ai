@@ -1,0 +1,6 @@
+export const POST_TYPES = {
+    MCQ: "MCQ",
+    TRUE_FALSE: "TRUE_FALSE",
+    FILL_BLANK: "FILL_BLANK",
+    DID_YOU_KNOW: "DID_YOU_KNOW"
+};

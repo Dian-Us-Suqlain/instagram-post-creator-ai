@@ -1,0 +1,87 @@
+.ig-shell {
+    background: #fff;
+    height: 100%;
+    border-radius: 26px;
+    overflow: hidden;
+    font-family: system-ui;
+}
+
+/* Top bar */
+.ig-top-bar {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.ig-back {
+    font-size: 24px;
+    margin-right: 12px;
+}
+
+.ig-title-main {
+    font-weight: 600;
+}
+
+.ig-title-sub {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Post */
+.ig-post {
+    border-bottom: 1px solid #eee;
+}
+
+.ig-post-header {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+}
+
+.ig-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.ig-user {
+    flex: 1;
+}
+
+.ig-username {
+    font-weight: 600;
+}
+
+.ig-audio {
+    font-size: 12px;
+    color: #666;
+}
+
+.ig-more {
+    font-size: 18px;
+}
+
+/* Media */
+.ig-post-media {
+    background: #000;
+}
+
+/* Actions */
+.ig-actions {
+    display: flex;
+    gap: 14px;
+    padding: 10px 12px;
+    font-size: 20px;
+}
+
+.ig-save {
+    margin-left: auto;
+}
+
+/* Caption */
+.ig-caption {
+    padding: 0 12px 12px;
+    font-size: 14px;
+}

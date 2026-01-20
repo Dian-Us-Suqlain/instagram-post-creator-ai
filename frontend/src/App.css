@@ -1,0 +1,35 @@
+.container {
+  display: flex;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+.editor,
+.preview {
+  width: 50%;
+  padding: 20px;
+}
+
+.editor textarea,
+.editor input,
+.editor select {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.brand {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.engagement {
+  margin-top: 15px;
+  color: #666;
+}

@@ -1,0 +1,128 @@
+.ig-card {
+    background: linear-gradient(180deg,
+            #f4f7fb 0%,
+            #ffffff 100%);
+    border-radius: 28px;
+    padding: 28px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+.ig-content {
+    min-height: 60px;
+    max-height: 60px;
+    overflow: hidden;
+    margin-bottom: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+}
+
+.ig-content.scrollable {
+    overflow-y: auto;
+}
+
+.ig-content::-webkit-scrollbar {
+    width: 0;
+    background: transparent;
+}
+
+.ig-top-badge {
+    align-self: flex-start;
+    background: var(--edu-primary);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+}
+
+/* Header */
+.ig-header {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--edu-primary);
+    margin-bottom: 14px;
+}
+
+/* Question / Main Content */
+.ig-question {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.00;
+    color: var(--edu-text-primary);
+    margin-bottom: 12px;
+}
+
+/* Options */
+.ig-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ig-option {
+    background: white;
+    border-radius: 8px;
+    padding: 16px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid #e1e6ef;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+}
+
+.correct {
+    background: var(--edu-success-light);
+    border-color: var(--edu-success);
+}
+
+.wrong {
+    background: var(--edu-error-light);
+    border-color: var(--edu-error);
+}
+
+.ig-brand {
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+}
+
+.ig-brand img {
+    height: 22px;
+    opacity: 0.9;
+}
+
+/* Explanation */
+.ig-explanation {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--edu-text-secondary);
+}
+
+/* Footer */
+.ig-footer {
+    margin-top: auto;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ig-swipe {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--edu-text-secondary);
+}
+
+.ig-footer img {
+    height: 22px;
+    opacity: 0.9;
+}
+
+.exporting .ig-swipe {
+    display: none;
+}

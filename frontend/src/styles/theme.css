@@ -1,0 +1,14 @@
+:root {
+    /* Educative-inspired palette */
+    --edu-primary: #0a66c2;
+    --edu-primary-light: #e7f0fb;
+    --edu-success: #2e7d32;
+    --edu-success-light: #e6f4ea;
+    --edu-error: #d32f2f;
+    --edu-error-light: #fdecea;
+    --edu-text-primary: #111;
+    --edu-text-secondary: #555;
+    --edu-border: #ddd;
+    --edu-bg: #ffffff;
+    --edu-muted: #f6f8fa;
+}

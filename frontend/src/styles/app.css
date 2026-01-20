@@ -1,0 +1,122 @@
+.app-container {
+    display: flex;
+    height: 100vh;
+    background: #f4f7fb;
+    /* soft neutral background */
+    font-family: system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+/* LEFT SIDE — PREVIEW */
+.mobile-preview {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg,
+            #f4f7fb 0%,
+            #eef3fb 100%);
+}
+
+.mobile-frame {
+    position: relative;
+    width: 390px;
+    height: 780px;
+    border-radius: 36px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.mobile-bg {
+    position: absolute;
+    inset: 0;
+    background-image: url("../assets/mobile-bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(18px);
+    transform: scale(1.1);
+    /* prevents edge clipping */
+}
+
+/* subtle overlay to calm contrast */
+.mobile-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(244, 247, 251, 0.75);
+}
+
+.mobile-content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    padding: 16px;
+}
+
+/* RIGHT SIDE — EDITOR */
+.editor-panel {
+    flex: 1;
+    background: #ffffff;
+    padding: 32px;
+    border-left: 1px solid var(--edu-border);
+    overflow-y: auto;
+}
+
+.editor-panel h2 {
+    margin-bottom: 16px;
+    color: var(--edu-primary);
+}
+
+.editor-panel label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--edu-text-secondary);
+    margin-top: 16px;
+    display: block;
+}
+
+.editor-panel textarea,
+.editor-panel input,
+.editor-panel select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid var(--edu-border);
+    background: #fafafa;
+}
+
+.editor-panel textarea:focus,
+.editor-panel input:focus,
+.editor-panel select:focus {
+    outline: none;
+    border-color: var(--edu-primary);
+    background: #ffffff;
+}
+
+.editor-panel textarea,
+.editor-panel input,
+.editor-panel select {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.export-area {
+    width: 360px;
+    height: 450px;
+    background: white;
+}
+
+.download-btn {
+    margin: 20px 0;
+    padding: 12px 16px;
+    background: var(--edu-primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    opacity: 0.95;
+}
